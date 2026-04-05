@@ -1,7 +1,7 @@
 body {
     margin: 0;
     padding: 0;
-    background-color: #EAF6F6;
+    background-color: #F7F6E5; /* #EAF6F6; */
 }
 
 /* hr { /* It is a type selector
@@ -12,13 +12,17 @@ body {
     width: 5%;
 } */
 
+hr {
+    width: 93%;
+}
+
 h1 {
-    color: #66BFBF;
+    color: #111FA2;
     font-family: 'Lucida Handwriting', Courier, monospace;
 }
 
 h3 {
-    color: #66BFBF;
+    /* color: #66BFBF; */
     font-family: Verdana, Arial, Verdana;
 }
 
@@ -50,12 +54,12 @@ img:hover, button:hover {
 }
 
 .name {
-    color: #66BFBF;
+    color: #111FA2;
     margin: 20px 30px;
     cursor: pointer;
 }
 .navbar-text {
-    color: #66BFBF;
+    color: #111FA2;
     margin: 20px 30px;
     cursor: pointer;
 }
@@ -86,6 +90,10 @@ img:hover, button:hover {
     /* background-color: lightgoldenrodyellow; */
 }
 
+.options:hover {
+    color: #111FA2;
+}
+
 a {
     text-decoration: none;
     color: #66BFBF;
@@ -93,7 +101,7 @@ a {
 
 .footer-div {
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-between;
     align-items: start;
 }
 
@@ -105,10 +113,19 @@ a {
 }
 
 h4 {
+    color: #111FA2;
     margin-bottom: 0;
 }
 
 .footer-text {
     margin-top: 5px;
     margin-bottom: 100px;
+}
+
+.mobile-num {
+    margin-left: 60px;
+}
+
+.trade-mark {
+    margin-right: 60px;
 }
