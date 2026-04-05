@@ -16,7 +16,7 @@ hr {
     width: 93%;
 }
 
-h1 {
+.my-name {
     color: #111FA2;
     font-family: 'Lucida Handwriting', Courier, monospace;
 }
@@ -96,7 +96,6 @@ img:hover, button:hover {
 
 a {
     text-decoration: none;
-    color: #66BFBF;
 }
 
 .footer-div {
