@@ -106,9 +106,12 @@ a {
 
 .link {
     text-decoration: none;
-    color: black;
+    color: white;
     font-weight: bolder;
     font-size: larger;
+    border: 6px solid blue;
+    border-radius: 25%;
+    background-color: blue;
 }
 
 h4 {
@@ -118,7 +121,7 @@ h4 {
 
 .footer-text {
     margin-top: 5px;
-    margin-bottom: 100px;
+    margin-bottom: 50px;
 }
 
 .mobile-num {
