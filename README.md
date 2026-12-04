@@ -1,3 +1,5 @@
-# cv
-My personal site
-url: https://dev-zoro.github.io/nikhil/
+# Personal Website
+
+Nikhil Patil's personal portfolio, built with plain HTML, CSS and JavaScript.
+
+Open `index.html` in a browser to view it.

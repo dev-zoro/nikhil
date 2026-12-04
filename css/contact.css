@@ -1,0 +1,48 @@
+/* Contact page only — shared styles live in styles.css */
+.contact-wrap {
+	display: grid;
+	grid-template-columns: 1fr 1.3fr;
+	gap: 2rem;
+	align-items: start;
+}
+form {
+	display: grid;
+	gap: 1rem;
+}
+label {
+	font-weight: 600;
+	font-size: 0.95rem;
+}
+input,
+textarea {
+	width: 100%;
+	padding: 0.75rem 1rem;
+	margin-top: 0.3rem;
+	font: inherit;
+	color: var(--ink);
+	background: var(--bg);
+	border: 1px solid var(--line);
+	border-radius: 10px;
+}
+input:focus,
+textarea:focus {
+	outline: 2px solid var(--accent);
+	border-color: transparent;
+}
+textarea {
+	resize: vertical;
+	min-height: 150px;
+}
+.contact-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+.contact-list li {
+	margin-bottom: 0.8rem;
+}
+@media (max-width: 720px) {
+	.contact-wrap {
+		grid-template-columns: 1fr;
+	}
+}
