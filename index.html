@@ -1,104 +1,80 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8">
-        <title>Nikhil's Personal Site</title>
-        <meta name="desciption" content="These site give the information about Nikhil Patil.It's the persoanl webiste of Nikhil.">
-        <link rel="shortcut icon" href="resources/MyPhoto.jpeg" type="image/x-icon">
-        <link rel="stylesheet" href="css/styles.css">
-
-    </head>
-    
-    <body>
-        <nav class="nav-bar">
-            <div class="navbar-div1">
-                <h2 class="name"><a href="index.html">Nikhil Patil</a></h2>
-            </div>
-            <div class="navbar-div2">
-                <h2><a class="navbar-text" href="html/resume.html">Resume</a></h2>
-                <h2><a class="navbar-text" href="html/projects.html">Projects</a></h2>
-                <h2><a class="navbar-text" href="html/contact.html">Contact</a></h2>
-            </div>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nikhil Patil — Data Engineer</title>
+    <meta name="description" content="Personal website of Nikhil Patil, a Data Engineer at TCS Pune who loves data warehousing and web design.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%233e54ac'/%3E%3Ctext x='50' y='72' font-size='64' text-anchor='middle' fill='white' font-family='Georgia'%3EN%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;600&display=swap">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="container nav" aria-label="Main">
+            <a class="brand" href="index.html">Nikhil Patil</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="html/resume.html">Resume</a></li>
+                <li><a href="html/projects.html">Projects</a></li>
+                <li><a href="html/contact.html">Contact</a></li>
+            </ul>
+            <span>
+                <button class="icon-btn" id="theme-btn" aria-label="Toggle dark mode"></button>
+                <button class="icon-btn menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+            </span>
         </nav>
-        <div class="table-div">
-            <table class="img-intro" cellspacing="20">
-                <tr>
-                    <td><img src="resources/MyPhoto.jpeg" alt="My Profile Picture" width="350px" height="350px"></td>
-                    <td class="about-me"><h1 class="my-name"><a href="index.html">Nikhil Patil</a></h1>
-                        <p><b>A Bit About Me</b></p>
-                        <p>I am a Engineering Graduate. Working as a Data Engineer at TCS Pune. Love to work with Data and 
-                            store it in the data warehouse to draw insights from the data to make business decisions.
-                            <br>Web development is my hobby love to play with sites and desgin for fun. 
-                        </p>
-                        <div class="opt-div">
-                            <h3><a class="options" href="html/resume.html">Resume</a></h3>
-                            <h3><a class="options" href="html/projects.html">Projects</a></h3>
-                            <h3><a class="options" href="html/contact.html">Contact</a></h3>
-                        </div>
-                    </td>
-                </tr>
-            </table>
-        </div>
-        <!-- 💚😎 you can also add emoj's -->
-        <!-- <hr> -->
-        <!-- <h3>Education's</h3>
-        <ul>
-            <li>Krushna High School</li>
-            <li>M.K.Shinde jr College</li>
-            <li><a href="https://moderncoe.edu.in/" target="_blank" title="Click here">Modern College of Engineering</a></li>  
-        </ul> -->
-        <!-- <hr> -->
-        <!-- <h3>My Hobbies</h3>
-        <ol>
-            <li>Sports</li>
-                <ul type="square">
-                    <li>Cricket</li>
-                    <li>Football</li>
-                    <li>Basketball</li>
-                </ul>
-            <li>Travelling</li>
-            <li>Gaming</li>
-                <ul type="square">
-                    <li><a href="https://www.callofduty.com/" target="_blank">Call of Duty</a></li>
-                    <li><a href="https://www.ea.com/en-gb/games/cricket/cricket-2007" target="_blank">Cricket 2007</a></li>
-                </ul>
-        </ol> -->
-        <!-- <hr> -->
-        <!-- <h3>Skills</h3>
-       
-        <table cellspacing="10">
-            <tr>
-                <td>C++ </td>
-                <td>⭐⭐⭐</td>
-            </tr>
-            <tr>
-                <td>C</td>
-                <td>⭐⭐⭐⭐</td>
-            </tr>    
-            <tr>
-                <td>Drawing</td>
-                <td>⭐⭐⭐⭐</td>
-            </tr>
-        </table>   -->
-        <hr>
-        <footer class="footer">
-            <div class="footer-div">
-                <div class="mobile-num">
-                    <h4>Phone:</h4>
-                    <p class="footer-text">9607504875</p>
-                </div>
-                <div class="email-id">
-                    <h4>Email:</h4>
-                    <p class="footer-text">patilnikhil.developer@gmail.com</p>
-                </div>
-                <div class="social-media">
-                    <h4>Follow Me</h4>
-                    <p class="footer-text"><a class="link" href="https://www.linkedin.com/in/nikhil-patil-2b6b62213/" target="_blank">In</a></p>
-                </div>
-                <div class="trade-mark">
-                    <h4>© 2035 By Nikhil Patil.</h4>
+    </header>
+    <main class="container">
+        <section class="hero">
+            <div>
+                <p class="eyebrow">Data Engineer · Pune</p>
+                <h1>Hi, I'm Nikhil.</h1>
+                <p>I'm an engineering graduate working as a Data Engineer at TCS, Pune. I love storing data in warehouses and turning it into insights that help businesses make decisions. Web design is my hobby, so I play with sites for fun.</p>
+                <div class="actions">
+                    <a class="btn" href="html/resume.html">View Resume</a>
+                    <a class="btn ghost" href="html/contact.html">Get in touch</a>
                 </div>
             </div>
-        </footer>
-    </body>
+            <img src="resources/MyPhoto.jpeg" alt="Photo of Nikhil Patil" width="360" height="360">
+        </section>
+
+        <section class="reveal">
+            <h2>Skills</h2>
+            <!-- Add your real tools here, e.g. SQL, Python... -->
+            <ul class="chips">
+                <li>Data Warehousing</li><li>C</li><li>C++</li><li>HTML &amp; CSS</li><li>JavaScript</li><li>Drawing</li>
+            </ul>
+        </section>
+
+        <section class="reveal">
+            <h2>Education</h2>
+            <ul class="timeline">
+                <li><strong><a href="https://moderncoe.edu.in/" target="_blank" rel="noopener noreferrer">Modern College of Engineering</a></strong><span class="muted">Engineering</span></li>
+                <li><strong>M.K. Shinde Jr. College</strong><span class="muted">Junior College</span></li>
+                <li><strong>Krushna High School</strong><span class="muted">School</span></li>
+            </ul>
+        </section>
+
+        <section class="reveal">
+            <h2>Beyond work</h2>
+            <ul class="chips">
+                <li>Cricket</li><li>Football</li><li>Basketball</li><li>Travelling</li>
+                <li><a href="https://www.callofduty.com/" target="_blank" rel="noopener noreferrer">Call of Duty</a></li>
+                <li><a href="https://www.ea.com/en-gb/games/cricket/cricket-2007" target="_blank" rel="noopener noreferrer">Cricket 2007</a></li>
+            </ul>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <span>© <span data-year>2026</span> Nikhil Patil</span>
+            <ul>
+                <li><a href="mailto:patilnikhil.developer@gmail.com">Email</a></li>
+                <li><a href="https://www.linkedin.com/in/nikhil-patil-2b6b62213/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
 </html>
